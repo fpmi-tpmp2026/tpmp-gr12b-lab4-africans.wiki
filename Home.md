@@ -23,5 +23,17 @@
   
 <img width="641" height="490" alt="Диаграмма Классов drawio" src="https://github.com/user-attachments/assets/e666e8d8-aace-4678-8c94-cfc96ded4dfc" />
   
+#### Диаграмма последовательностей
+
+Данные диаграммы представляют последовательность действий внутри программы при определенном действии пользователя.  
+  
+<img width="1303" height="419" alt="Диаграмма полсдеовательностей drawio" src="https://github.com/user-attachments/assets/1949102f-8a5d-43a3-817e-5b8b34fb1fe8" />
+  
+#### Диаграмма компонентов
+
+Данная диаграмма отображает структуру проекта.  
+  
+<img width="997" height="706" alt="Диаграмма компонентов drawio" src="https://github.com/user-attachments/assets/77cff91d-29a5-4004-a209-62a7962c6e26" />
+  
 ## Additional
 [Репозиторий с проектом](https://github.com/tyazheelo/lab4)
