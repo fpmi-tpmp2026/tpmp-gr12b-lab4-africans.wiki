@@ -3,6 +3,8 @@
 - просмотр отчетов,
 - обновление данных,
 - расчет призового фонда для тройки призеров последнего забега.
+## Additional
+[Репозиторий с проектом](https://github.com/tyazheelo/lab4)
 ## Individual projects
 ### Sakharuk Karyna
 [Страница с заданием](https://github.com/fpmi-tpmp2026/tpmp-gr12b-lab4-africans/wiki/Sakharuk-Karyna)  
@@ -35,5 +37,4 @@
   
 <img width="997" height="706" alt="Диаграмма компонентов drawio" src="https://github.com/user-attachments/assets/77cff91d-29a5-4004-a209-62a7962c6e26" />
   
-## Additional
-[Репозиторий с проектом](https://github.com/tyazheelo/lab4)
+
