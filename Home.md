@@ -6,7 +6,7 @@
 ## Individual projects
 ### Sakharuk Karyna
 [Страница с заданием](https://github.com/fpmi-tpmp2026/tpmp-gr12b-lab4-africans/wiki/Sakharuk-Karyna)  
-#### Диаграмма возможностей.
+#### Диаграмма вариантов использования
 Данная диаграмма отображает возможности функционирования пользователя с программой. На фотографии представленной ниже проиллюстрированы только несколько возможностей.  
 <img width="754" height="562" alt="Диаграмма Вариантов использования drawio" src="https://github.com/user-attachments/assets/f61c3750-d282-4c28-9f3e-00e98d8f5fcc" />  
 
