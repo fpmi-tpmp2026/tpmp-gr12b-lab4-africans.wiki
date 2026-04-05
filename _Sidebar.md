@@ -8,5 +8,7 @@
 *   [ZhukEgor](ZhukEgor)
     *   [Egor'sDiagramm](EgorsDiagramm)
 </details>
-[ProjectSpecification](ProjectSpecification)
+
+[ProjectSpecification](ProjectSpecification)  
+
 [AdditionalSpecification](AdditionalSpecification)
