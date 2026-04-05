@@ -4,6 +4,6 @@
 - обновление данных,
 - расчет призового фонда для тройки призеров последнего забега.
 ## Individual projects
-[Страница с заданием Сахарук Карины](Sakharuk Karyna)
+[Страница с заданием Сахарук Карины](https://github.com/fpmi-tpmp2026/tpmp-gr12b-lab4-africans/wiki/Sakharuk-Karyna)
 ## Additional
 [Репозиторий с проектом](https://github.com/tyazheelo/lab4)
