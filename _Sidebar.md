@@ -5,5 +5,6 @@
 
 *   [SakharukKaryna](SakharukKaryna)
     *   [Karyna'sDiagramm](KarynasDiagramm)
-
+*   [ZhukEgor](ZhukEgor)
+    *   [Egor'sDiagramm](EgorsDiagramm)
 </details>
