@@ -3,7 +3,7 @@
 <details open>
 <summary><b>Individual Projects</b></summary>
 
-*   [KarynaSakharuk](KarynaSakharuk)
+*   [Sakharuk Karyna](Sakharuk Karyna)
     *   [Karyna'sDiagramm](KarynasDiagramm)
 
 </details>
