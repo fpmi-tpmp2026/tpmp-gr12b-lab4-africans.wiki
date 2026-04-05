@@ -1,7 +1,7 @@
-[🏠 Home](Home)
+[Home](Home)
 
 <details open>
-<summary><b>📁 Individual Projects</b></summary>
+<summary><b>Individual Projects</b></summary>
 
 *   [KarynaSakharuk](KarynaSakharuk)
     *   [Karyna'sDiagramm](KarynasDiagramm)
