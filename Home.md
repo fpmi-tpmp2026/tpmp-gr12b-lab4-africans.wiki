@@ -17,5 +17,11 @@
   
 <img width="1097" height="648" alt="Диаграмма деятельности" src="https://github.com/user-attachments/assets/4186feef-641f-4386-af2d-6a033bc4c9b2" />
   
+#### Диаграмма классов
+
+Данные диаграммы представляют и показывают связи различных классов, в которых указаны их атрибуты и методы.
+  
+<img width="641" height="490" alt="Диаграмма Классов drawio" src="https://github.com/user-attachments/assets/e666e8d8-aace-4678-8c94-cfc96ded4dfc" />
+  
 ## Additional
 [Репозиторий с проектом](https://github.com/tyazheelo/lab4)
