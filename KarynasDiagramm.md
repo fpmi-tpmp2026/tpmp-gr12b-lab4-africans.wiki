@@ -1,29 +1,29 @@
 ## Диаграмма вариантов использования
 Данная диаграмма отображает возможности функционирования пользователя с программой. На фотографии представленной ниже проиллюстрированы только несколько возможностей.  
   
-<img width="754" height="562" alt="Диаграмма Вариантов использования drawio" src="https://github.com/user-attachments/assets/f61c3750-d282-4c28-9f3e-00e98d8f5fcc" />  
-
+<img width="792" height="611" alt="Диаграмма Вариантов использования-Страница-1 drawio" src="https://github.com/user-attachments/assets/ca414417-bb45-451b-882f-6d9e2b808219" />
+  
 ## Диаграмма действия
 
 Данная фотография состоит из двух диаграмм. На верхней представлена авторизация пользователя, на нижней последовательность действий при добавлении компании.  
   
-<img width="1097" height="648" alt="Диаграмма деятельности" src="https://github.com/user-attachments/assets/4186feef-641f-4386-af2d-6a033bc4c9b2" />
+<img width="1144" height="712" alt="Диаграмма Вариантов использования-Страница-2 drawio" src="https://github.com/user-attachments/assets/90c40afc-70ab-4738-9121-bbe09e9774ad" />
   
 ## Диаграмма классов
 
 Данные диаграммы представляют и показывают связи различных классов, в которых указаны их атрибуты и методы.
   
-<img width="641" height="490" alt="Диаграмма Классов drawio" src="https://github.com/user-attachments/assets/e666e8d8-aace-4678-8c94-cfc96ded4dfc" />
+<img width="712" height="570" alt="Диаграмма Вариантов использования-Страница-3 drawio" src="https://github.com/user-attachments/assets/3ef3ed5c-7bdf-4ab5-af81-f9091b1ad4a9" />
   
 ## Диаграмма последовательностей
 
 Данные диаграммы представляют последовательность действий внутри программы при определенном действии пользователя.  
   
-<img width="1303" height="419" alt="Диаграмма полсдеовательностей drawio" src="https://github.com/user-attachments/assets/1949102f-8a5d-43a3-817e-5b8b34fb1fe8" />
+<img width="1367" height="512" alt="Диаграмма Вариантов использования-Страница-4 drawio" src="https://github.com/user-attachments/assets/5bb1f716-f157-4e4a-9c1f-145a3aaa9620" />
   
 ## Диаграмма компонентов
 
 Данная диаграмма отображает структуру проекта.  
   
-<img width="997" height="706" alt="Диаграмма компонентов drawio" src="https://github.com/user-attachments/assets/77cff91d-29a5-4004-a209-62a7962c6e26" />
+<img width="1064" height="773" alt="Диаграмма Вариантов использования-Страница-5 drawio" src="https://github.com/user-attachments/assets/8bb829b9-bdc5-44a9-b77d-149b087d28f5" />
   
