@@ -16,4 +16,10 @@
 
 <img width="530" height="638" alt="image" src="https://github.com/user-attachments/assets/b5a7461b-59d6-47a3-aac4-8fd9b4cc71f1" />
 
+## Диаграмма последовательности
+### диаграмма для аутентификации в приложении
+
+<img width="643" height="784" alt="image" src="https://github.com/user-attachments/assets/0a6b664c-9f1c-4c82-8435-1fb168040c48" />
+
+
 
