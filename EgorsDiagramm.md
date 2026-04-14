@@ -21,5 +21,9 @@
 
 <img width="643" height="784" alt="image" src="https://github.com/user-attachments/assets/0a6b664c-9f1c-4c82-8435-1fb168040c48" />
 
+### диаграмма для добавления владельца телефона в приложении
+![Диаграмм1](https://github.com/user-attachments/assets/5d830873-dc93-4d51-8af2-1a68c16bae6d)
+
+
 
 
