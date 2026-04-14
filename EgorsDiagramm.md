@@ -7,3 +7,7 @@
 ### диаграмма для аутентификации в приложении
 
 <img width="724" height="616" alt="image" src="https://github.com/user-attachments/assets/f044b3d2-7972-4072-9525-d3189383ba3a" />
+
+### диаграмма для добавления владельца телефона в приложении
+
+<img width="884" height="711" alt="image" src="https://github.com/user-attachments/assets/f0b87ef8-e6f9-4e60-98fc-7982043ea4a9" />
