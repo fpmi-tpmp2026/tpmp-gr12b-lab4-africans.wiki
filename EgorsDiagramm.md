@@ -11,3 +11,9 @@
 ### диаграмма для добавления владельца телефона в приложении
 
 <img width="884" height="711" alt="image" src="https://github.com/user-attachments/assets/f0b87ef8-e6f9-4e60-98fc-7982043ea4a9" />
+
+## Диаграмма классов
+
+<img width="530" height="638" alt="image" src="https://github.com/user-attachments/assets/b5a7461b-59d6-47a3-aac4-8fd9b4cc71f1" />
+
+
