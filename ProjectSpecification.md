@@ -9,6 +9,11 @@
 <img width="746" height="622" alt="lab4-Страница-2 drawio" src="https://github.com/user-attachments/assets/f48ffd70-1928-4d3d-8eb3-43907cd3e3b4" />
   
 ## Диаграмма действия
+### диаграмма для аутентификации в приложении
+
+<img width="724" height="616" alt="image" src="https://github.com/user-attachments/assets/cb0a573c-782c-4976-b7ac-6ef925855a69" />
+
+### диаграмма для добавления забега в приложении
 На данной диаграмме показаны действия при добавлении забега. То есть мы вводим данные забега и дальше их проверяем. Если некорректные данные, то выводится ошибка, иначе все хорошо и забег добавляется.
   
 <img width="853" height="383" alt="lab4-Страница-3 drawio" src="https://github.com/user-attachments/assets/7ebbf5bc-0b56-4eae-9aeb-180d35aa81f0" />
