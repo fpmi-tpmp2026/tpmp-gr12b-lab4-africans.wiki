@@ -10,6 +10,8 @@
     *   [Egor'sDiagramm](EgorsDiagramm)
 </details>
 
+[FunctionalRequirements](FunctionalRequirements)
+
 [ProjectSpecification](ProjectSpecification)  
 
 [AdditionalSpecification](AdditionalSpecification)
