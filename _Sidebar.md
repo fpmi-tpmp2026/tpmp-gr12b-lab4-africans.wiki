@@ -13,3 +13,4 @@
 * [FunctionalRequirements](FunctionalRequirements)
 * [ProjectSpecification](ProjectSpecification)  
 * [AdditionalSpecification](AdditionalSpecification)
+* [DatabaseSchema](DatabaseSchema)
